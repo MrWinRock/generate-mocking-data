@@ -1,0 +1,22 @@
+{
+  "name": "generate-mocking-data",
+  "version": "0.1.0",
+  "index": "index.ts",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "scripts": {
+    "start": "bun run ./index.ts"
+  },
+  "peerDependencies": {
+    "typescript": "^5.9.3"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.1.0",
+    "@types/dotenv": "^8.2.3",
+    "@types/mongodb": "^4.0.7",
+    "mongodb": "^6.20.0",
+    "zod": "^4.1.12"
+  }
+}
